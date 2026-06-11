@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Data Analysis & Prediction</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌤 Weather Data Analysis & Prediction</h1>
+
+    <div class="card">
+        <label>Enter Historical Temperatures (°C)</label>
+
+        <textarea id="temps" rows="5"
+        placeholder="28,29,30,31,32,33,34"></textarea>
+
+        <button onclick="analyzeWeather()">
+            Analyze & Predict
+        </button>
+
+        <div id="results"></div>
+    </div>
+
+    <canvas id="weatherChart" width="900" height="450"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>`
